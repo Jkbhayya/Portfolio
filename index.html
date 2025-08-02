@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI/ML Engineer Portfolio</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    
+    <!-- Sec#1: Homepage Branding and Intro with Navigation Buttons -->
+    <header class="branding">
+    <h1>Jawad Khalil</h1>
+    <h2>AI / ML Engineer</h2>
+    <p>Innovating with data, building intelligent solutions.</p>
+    <nav class="header-nav">
+        <a href="#about-me" class="nav-btn">About </a>
+        <a href="#projects" class="nav-btn">Projects</a>
+        <a href="#contact" class="nav-btn">Contact </a>
+    </nav>
+</header>
+
+    <!-- Sec#2: About Me Section -->
+    <section id="about-me">
+        <h2>About Me</h2>
+        <p>
+            I am Jawad Khalil, an enthusiastic AI/ML Engineer passionate about building intelligent solutions and leveraging data for innovation. With a strong academic background and hands-on experience in machine learning, deep learning, and Robotics, I strive to solve real-world problems and contribute to the advancement of artificial intelligence.
+        </p>
+    </section>
+
+    <!-- Sec#3: Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Python, C++</li><br><br>
+            <li>Web Designing (HTML, CSS)</li><br>
+            <li>Machine Learning (scikit-learn, TensorFlow, PyTorch)</li><br>
+            <li>Deep Learning, NLP, Computer Vision</li><br>
+            <li>Data Analysis & Visualization (Pandas, Matplotlib, Seaborn)</li><br>
+            <!-- <li>Cloud (AWS, Azure, GCP)</li> -->
+            <li>GitHub, Git</li>
+        </ul>
+    </section>
+
+    <!-- Sec#4: Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <div class="project">
+                <h3>House Price Prediction</h3>
+                <p>Machine Learning project for predicting the price of a house depending on several factors i.e Area, Number of rooms etc using Random Forest Algorithm</p>
+            </div>
+            <div class="project">
+                <h3>Loan Eligibility Predictor</h3>
+                <p>Decides whether a person is eligible for a loan or not by checking several factors i.e Income, Number of dependents, Marital Status etc using the XGBoost Algorithm</p>
+            </div>
+            <!-- <div class="project">
+                <h3>Stock Price Predictor</h3>
+                <p>Time-series forecasting using LSTM networks and financial datasets.</p>
+            </div> -->
+            <!-- Add more projects as needed -->
+        </div>
+    </section>
+
+    <!-- Sec#5: Academic Background -->
+    <section id="academic">
+        <h2>Academic Background</h2>
+        <ul>
+            <li>Bachelors in Artificial Intelligence BS(AI) <br>(2023-2027)</li>
+            <li>F.Sc from Punjab Group of Colleges <br>(2021-2023)</li>
+            <!-- <li>M.Sc. in Computer Science, XYZ University (2023)</li> -->
+        </ul>
+    </section>
+
+    <!-- Sec#6: Contact Me -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-buttons">
+           <a href="mailto:jawaadkhalil610@gmail.com" class="contact-btn gmail" title="Email">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Gmail" />
+    </a>
+
+    <!-- LinkedIn (external link should use target="_blank" and rel="noopener noreferrer") -->
+    <a href="https://linkedin.com/in/jawadkhalil2867" target="_blank" rel="noopener noreferrer" class="contact-btn linkedin" title="LinkedIn">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" />
+    </a>
+            <a href="https://wa.me/+923455688668" target="_blank" class="contact-btn whatsapp" title="WhatsApp">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp" />
+            </a>
+        </div>
+        <ul>
+            <li>Email: <a href="mailto:jawaadkhalil610@gmail.com">jawaadkhalil610@gmail.com</a></li>
+            <li>LinkedIn: <a href="https://linkedin.com/in/jawadkhalil2867" target="_blank">linkedin.com/in/jawadkhalil2867</a></li>
+            <li>WhatsApp: <a href="https://wa.me/+923455688668" target="_blank">+923455688668</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Jawad Khalil. All rights reserved.</p>
+    </footer>
+
+    <script>
+    function toggleDarkMode() {
+        document.body.classList.toggle('dark-mode');
+        const btn = document.querySelector('.dark-mode-toggle');
+        if(document.body.classList.contains('dark-mode')) {
+            btn.textContent = "☀️ Light Mode";
+        } else {
+            btn.textContent = "🌙 Dark Mode";
+        }
+    }
+    </script>
+</body>
+</html>
